@@ -1,0 +1,80 @@
+/* ================Screen small============ */
+@media screen and (width >=36rem) {
+    .container {
+        width: 33.75rem;
+        padding-inline: 0;
+        margin-inline: auto;
+    }
+}
+
+/* ================Screen medium============ */
+@media screen and (width >=48rem) {
+    .container {
+        width: 45rem;
+    }
+
+    .testimonials .testimonial-1 {
+        grid-column: span 6;
+    }
+
+    .testimonials .testimonial-3 {
+        grid-column: 7/span 6;
+        grid-row: 1 / 2;
+    }
+
+    .testimonials .testimonial-2 {
+        grid-column: 1 / 7;
+    }
+
+
+    .testimonials .testimonial-4 {
+        grid-column: 7 / 13;
+    }
+
+    .testimonials .testimonial-5 {
+        grid-column: span 12;
+    }
+}
+
+/* ================Screen large============ */
+@media screen and (width >=62rem) {
+    .container {
+        width: 60rem;
+    }
+}
+
+/* ================Screen X large============ */
+@media screen and (width >=80rem) {
+    .container {
+        width: 71.25rem;
+    }
+
+    .testimonials .testimonial-1 {
+        grid-column: 1 / 7;
+    }
+
+    .testimonials .testimonial-2 {
+        grid-column: 7 / 10;
+    }
+
+    .testimonials .testimonial-3 {
+        grid-column: span 3;
+        grid-row: span 2;
+    }
+
+    .testimonials .testimonial-4 {
+        grid-column: 1 / 4;
+    }
+
+
+    .testimonials .testimonial-5 {
+        grid-column: span 6;
+    }
+}
+
+/* ================Screen XX large============ */
+@media screen and (width >=90rem) {
+    .container {
+        width: 82.5rem;
+    }
+}

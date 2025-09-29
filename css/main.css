@@ -1,0 +1,222 @@
+/* ==================Start Google Fonts================== */
+@font-face {
+    font-family: "BarlowSemiCondensed";
+    src: url(../fonts/BarlowSemiCondensed-Medium.ttf);
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "BarlowSemiCondensed";
+    src: url(../fonts/BarlowSemiCondensed-SemiBold.ttf);
+    font-weight: 600;
+    font-display: swap;
+}
+
+/* ==================End Google Fonts================== */
+/* ==================Start Global Style================== */
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+:root {
+    --purple-50: hsl(260, 100%, 95%);
+    --purple-300: hsl(263, 55%, 52%);
+    --white: hsl(0, 0%, 100%);
+    --gray-100: hsl(214, 17%, 92%);
+    --gray-200: hsla(0, 0%, 70%);
+    --gray-400: hsl(224, 10%, 45%);
+    --gray-500: hsl(217, 19%, 35%);
+    --dark-blue: hsl(219, 29%, 14%);
+    --black: hsl(0, 0%, 7%);
+
+}
+
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    font-size: .8125rem;
+    font-family: "BarlowSemiCondensed", sans-serif;
+    font-weight: 500;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit;
+    font-family: "BarlowSemiCondensed", sans-serif;
+    font-weight: 600;
+    color: var(--gray-200);
+}
+
+.lh-16 {
+    line-height: 1.6;
+}
+
+h2+p {
+    color: var(--gray-200);
+}
+
+.container {
+    width: 100%;
+    padding-inline: .75rem;
+}
+
+
+div img {
+    display: block;
+    width: 100%;
+}
+
+
+.image-client {
+    width: 2rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--gray-100);
+}
+
+
+.center-content {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+    justify-content: flex-start;
+}
+
+.position-relative {
+    position: relative;
+}
+
+.position-absolute {
+    position: absolute;
+}
+
+
+.fs-23 {
+    font-size: 1.4375rem;
+}
+
+.fs-15 {
+    font-size: .9375rem;
+}
+
+.fw-600 {
+    font-weight: 600;
+}
+
+.mt-30 {
+    margin-top: 1.875rem;
+}
+
+.my-30 {
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+.mb-5 {
+    margin-bottom: .3125rem;
+}
+
+.bg-purple {
+    background-color: var(--purple-300);
+}
+
+.text-gray-100 {
+    color: var(--gray-100);
+}
+
+.text-gray-200 {
+    color: var(--gray-200);
+}
+
+
+
+.purple-50 {
+    color: var(--purple-50);
+}
+
+
+.text-gray-500 {
+    color: var(--gray-500);
+}
+
+.text-gray-400 {
+    color: var(--gray-500);
+}
+
+.opacity-50 {
+    opacity: 50%;
+}
+
+
+
+/* ==================End Global Style================== */
+
+.testimonials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-inline: 3.125rem;
+}
+
+.testimonial {
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px #6d6b6b6b;
+}
+
+.testimonials .container {
+    padding:  100px 0;
+    display: grid;
+    height: fit-content;
+    gap: 1.5rem;
+    grid-template-columns: repeat(12, 1fr);
+}
+
+
+.testimonials .testimonial-1 {
+    grid-column: 1 / 13;
+    background-image: url(../images/bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: 400px top;
+}
+
+.testimonials .testimonial-2 {
+    grid-column: 1 / 13;
+    background-color: var(--gray-500);
+}
+
+.testimonials .testimonial-3 {
+    grid-column: 1 / 13;
+    grid-row: span 2;
+    background-color: var(--white);
+}
+    
+.testimonials .testimonial-4 {
+    grid-column: 1 / 13;
+    background-color: var(--white);
+}
+
+
+.testimonials .testimonial-5 {
+    grid-column: 1 / 13;
+    background-color: var(--gray-500);
+}
+
+.attribution{
+    padding-block: 10px;
+    text-align: center;
+}
